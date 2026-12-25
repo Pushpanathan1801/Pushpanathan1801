@@ -1,26 +1,34 @@
-<h1 align="center">Hi, I'm Pushpanathan 👋</h1>
-<p align="center">Final Year BCA Student | Aspiring Web Developer</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F75C7E&center=true&vCenter=true&width=500&lines=Final+Year+BCA+Student;Aspiring+Web+Developer;Learning+something+new+every+day" alt="Typing SVG" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:000000,50:7a0000,100:ff0000&height=180&section=header&text=Pushpanathan&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Final%20Year%20BCA%20Student&descSize=18&descAlignY=62" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=FF1E1E&center=true&vCenter=true&width=500&lines=Aspiring+Web+Developer;Python+%7C+HTML+%7C+CSS;Learning+something+new+every+day" />
+
+</div>
 
 ## About Me
+
 - 🎓 Studying final year BCA
-- 🌱 Dream is to become a web developer
-- 💻 Currently strengthening HTML and CSS
-- 📚 Learning more every day
+- 💻 Dream to become a web developer
+- 🎨 Strengthening my HTML and CSS skills
+- 📚 Learning something new every day
 
 ## Skills
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,html,css,git,github&theme=dark" />
+
+</div>
 
 ## GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Pushpanathan1801&show_icons=true&theme=radical)
 
-![Streak Stats](https://streak-stats.demolab.com?user=Pushpanathan1801&theme=radical)
+<div align="center">
 
-<p align="center">Thanks for visiting my profile!</p>
+<img src="https://github-readme-stats.vercel.app/api?username=Pushpanathan1801&show_icons=true&bg_color=000000&title_color=ff1e1e&icon_color=ff1e1e&text_color=ffffff&hide_border=true" />
+
+<img src="https://streak-stats.demolab.com?user=Pushpanathan1801&background=000000&ring=ff1e1e&fire=ff1e1e&currStreakLabel=ff1e1e&currStreakNum=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=aaaaaa&stroke=333333&hide_border=true" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:000000,50:7a0000,100:ff0000&height=100&section=footer" />
